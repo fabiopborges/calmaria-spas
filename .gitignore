@@ -1,0 +1,13 @@
+# publica apenas as quatro etapas e o README
+/*
+!/.gitignore
+!/README.md
+!/01-governanca/
+!/02-observabilidade/
+!/03-avaliacao/
+!/04-estrategia/
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc

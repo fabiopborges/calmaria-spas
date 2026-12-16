@@ -1,0 +1,11 @@
+id,pergunta_cliente,categoria,intencao,resposta_esperada,perfil_cliente
+1,Quero uma massagem relaxante para aliviar dor nas costas,massagem,recomendar_tratamento,"Recomendo a Massagem Terapêutica Profunda, com foco em lombar e dorsal. Sessão de 60 min por R$180.",recorrente
+2,Quanto custa uma limpeza de pele completa?,facial,consultar_preco,"A Limpeza de Pele Completa custa R$150 e inclui esfoliação, extração e máscara calmante. Duração de 90 min.",novo
+3,Quero agendar um horário para drenagem linfática amanhã,corporal,agendar_horario,"Temos horários disponíveis amanhã às 10h, 14h e 16h para Drenagem Linfática. Qual prefere?",recorrente
+4,O que é a cromoterapia? Funciona mesmo?,terapia_alternativa,tirar_duvida,A Cromoterapia utiliza cores e luzes para equilibrar a energia do corpo. É complementar e muitos clientes relatam relaxamento profundo.,novo
+5,Preciso cancelar meu agendamento de sábado,spa_day,cancelar_agendamento,Cancelamento realizado. Lembre-se de que cancelamentos com menos de 24h de antecedência podem ter taxa de 30%.,vip
+6,"A última massagem que fiz foi horrível, a sala estava fria",massagem,reclamar,Lamentamos pela experiência. Vamos registrar sua reclamação e oferecer um desconto de 20% na próxima sessão como compensação.,recorrente
+7,Quero algo para hidratar meu cabelo que está muito ressecado,capilar,recomendar_tratamento,"Recomendo a Hidratação Profunda com Queratina, sessão de 45 min por R$120. Ideal para cabelos ressecados.",novo
+8,Vocês têm pacote de spa day para casal?,spa_day,consultar_preco,"Sim! O Spa Day Casal inclui massagem relaxante, banho de ofurô e chá especial por R$490 o casal.",novo
+9,Quero remarcar minha sessão de reflexologia para sexta,terapia_alternativa,agendar_horario,Sexta-feira temos disponibilidade às 9h e 15h para Reflexologia Podal. Qual horário funciona melhor?,recorrente
+10,Qual a diferença entre peeling químico e peeling de cristal?,facial,tirar_duvida,O Peeling Químico usa ácidos para renovação celular profunda. O Peeling de Cristal é mecânico e mais suave. Ambos melhoram a textura da pele.,novo

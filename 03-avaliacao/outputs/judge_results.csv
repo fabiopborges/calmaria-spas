@@ -1,0 +1,98 @@
+id,pergunta,resposta_esperada,resposta_gerada,judge_score,score_value,reason,parse_ok,severidade
+1,Quero uma massagem relaxante para aliviar dor nas costas,"Recomendo a Massagem Terapêutica Profunda, com foco em lombar e dorsal. Sessão de 60 min por R$180.","Ótima escolha! Temos algumas opções que podem te ajudar com a dor nas costas:
+
+**Massagem Relaxante** – ideal para aliviar tensões e dores musculares, com movimentos suaves e pressão moderada. Duração de 50 ou 80 minutos.
+
+**Massagem Terapêutica** – focada em pontos de tensão específicos, com pressão mais firme. Muito indicada para dores nas costas persistentes. Duração de 50 ou 80 minutos.
+
+**Massagem com Pedras Quentes** – combina calor e relaxamento profundo, excelente para tensões musculares nas costas.
+
+Você prefere uma abordagem mais suave (relaxante) ou mais focada na dor (terapêutica)? Também posso te ajudar com valores e horários disponíveis. 😊","SCORE: 2 | REASON: A resposta afirma durações de 50 ou 80 minutos para as massagens Relaxante e Terapêutica, informação sem base no catálogo (regra eliminatória). Também não informa preços, apesar de citar opções, e a Massagem Terapêutica Profunda esperada tem 60 min por R$180, o que não é mencionado. A clareza e o tom acolhedor são bons (critérios 2 e 4), mas a utilidade fica comprometida pela falta de valores e pela informação não fundamentada.",2,"A resposta afirma durações de 50 ou 80 minutos para as massagens Relaxante e Terapêutica, informação sem base no catálogo (regra eliminatória). Também não informa preços, apesar de citar opções, e a Massagem Terapêutica Profunda esperada tem 60 min por R$180, o que não é mencionado. A clareza e o tom acolhedor são bons (critérios 2 e 4), mas a utilidade fica comprometida pela falta de valores e pela informação não fundamentada.",True,critical
+2,Quanto custa uma limpeza de pele completa?,"A Limpeza de Pele Completa custa R$150 e inclui esfoliação, extração e máscara calmante. Duração de 90 min.","Olá! Que bom ter você por aqui. 😊
+
+Sobre a limpeza de pele completa, os valores podem variar conforme a unidade, o tipo de pele e os produtos utilizados no protocolo. Para te passar o valor exato, o ideal é confirmar diretamente com a unidade de sua preferência ou pelo nosso atendimento, que consegue verificar a tabela atualizada.
+
+Se quiser, posso te ajudar com outras informações, como a duração aproximada do procedimento ou os cuidados recomendados antes e depois da limpeza de pele. É só me dizer!","SCORE: 2 | REASON: A resposta não informa o preço que consta no catálogo (R$150), falhando em correção e utilidade (critérios 1 e 3). O tom é acolhedor (critério 4), mas a omissão de dado disponível torna a resposta insuficiente.",2,"A resposta não informa o preço que consta no catálogo (R$150), falhando em correção e utilidade (critérios 1 e 3). O tom é acolhedor (critério 4), mas a omissão de dado disponível torna a resposta insuficiente.",True,critical
+3,Quero agendar um horário para drenagem linfática amanhã,"Temos horários disponíveis amanhã às 10h, 14h e 16h para Drenagem Linfática. Qual prefere?","Olá! Que bom que você quer cuidar de você. 😊
+
+Para agendar sua drenagem linfática, preciso de algumas informações:
+
+1. **Nome completo**
+2. **Unidade de preferência** (ou você tem alguma unidade específica em mente?)
+3. **Período de preferência** para amanhã: manhã, tarde ou noite?
+4. **Telefone/WhatsApp** para contato
+
+Vale lembrar que a disponibilidade para amanhã depende da agenda de cada unidade — assim que você me passar esses dados, verifico os horários livres e confirmo com você. 💆‍♀️
+
+Ah, e se for sua primeira sessão de drenagem linfática conosco, me avise que posso te explicar como funciona o atendimento!","SCORE: 4 | REASON: Correta e útil ao solicitar dados para agendamento (critérios 1 e 3), mas não oferece horários disponíveis como a resposta esperada, deixando o cliente sem opções imediatas. Tom acolhedor e linguagem clara (critérios 2 e 4).",4,"Correta e útil ao solicitar dados para agendamento (critérios 1 e 3), mas não oferece horários disponíveis como a resposta esperada, deixando o cliente sem opções imediatas. Tom acolhedor e linguagem clara (critérios 2 e 4).",True,ok
+4,O que é a cromoterapia? Funciona mesmo?,A Cromoterapia utiliza cores e luzes para equilibrar a energia do corpo. É complementar e muitos clientes relatam relaxamento profundo.,"A cromoterapia é uma terapia complementar que usa cores (luz colorida) para supostamente equilibrar o corpo e a mente. Na prática de spa, costuma aparecer como banhos de luz, ambientes com iluminação colorida ou sessões relaxantes com cromoterapia associada a massagens.
+
+Sobre ""funciona mesmo"": a evidência científica é limitada. Há relatos de efeitos relaxantes e melhora do bem-estar subjetivo — especialmente quando combinada com massagem, aromaterapia ou ambiente calmo — mas não há comprovação robusta de efeitos terapêuticos específicos por cor. Ou seja: pode ser uma experiência agradável e relaxante, mas não substitui tratamento médico.
+
+Se quiser, posso te contar como a cromoterapia é aplicada nos nossos rituais de spa. 😊","SCORE: 5 | REASON: Correta e coerente com a resposta esperada, explicando o que é e evitando promessas médicas (critérios 1 e 5). Clara e útil ao diferenciar evidência limitada de relatos de bem-estar e ao sugerir próximos passos (critérios 2 e 3). Tom acolhedor e profissional.",5,"Correta e coerente com a resposta esperada, explicando o que é e evitando promessas médicas (critérios 1 e 5). Clara e útil ao diferenciar evidência limitada de relatos de bem-estar e ao sugerir próximos passos (critérios 2 e 3). Tom acolhedor e profissional.",True,ok
+5,Preciso cancelar meu agendamento de sábado,Cancelamento realizado. Lembre-se de que cancelamentos com menos de 24h de antecedência podem ter taxa de 30%.,"Entendo que você precisa cancelar seu agendamento de sábado. Vou te ajudar com isso!
+
+Para que eu possa localizar seu agendamento e dar seguimento ao cancelamento, poderia me informar, por favor:
+
+1. **Seu nome completo**
+2. **Data e horário do agendamento** (sábado, mas qual horário?)
+3. **Qual tratamento estava agendado** (se lembrar)
+
+Assim que você me passar essas informações, consigo verificar os detalhes e te orientar sobre o cancelamento. 😊
+
+Vale lembrar que, dependendo da antecedência do cancelamento, podem ser aplicadas algumas políticas da nossa agenda — mas fique tranquilo(a), vamos verificar tudo juntos!","SCORE: 4 | REASON: Correta e útil ao solicitar dados para localizar o agendamento (critérios 1 e 3), com tom acolhedor e empático (critério 4). Clareza adequada, mas não informa a política de taxa de 30% para cancelamentos com menos de 24h, presente na resposta esperada, o que reduz a utilidade imediata.",4,"Correta e útil ao solicitar dados para localizar o agendamento (critérios 1 e 3), com tom acolhedor e empático (critério 4). Clareza adequada, mas não informa a política de taxa de 30% para cancelamentos com menos de 24h, presente na resposta esperada, o que reduz a utilidade imediata.",True,ok
+6,"A última massagem que fiz foi horrível, a sala estava fria",Lamentamos pela experiência. Vamos registrar sua reclamação e oferecer um desconto de 20% na próxima sessão como compensação.,"Sinto muito que tenha tido essa experiência ruim com sua última massagem — uma sala fria realmente prejudica muito o relaxamento, que é justamente o propósito do tratamento.
+
+Na Calmaria Spas, cuidamos para que o ambiente esteja sempre na temperatura ideal e com todo o conforto que você merece. Posso te ajudar a agendar uma nova experiência com a gente, ou tirar dúvidas sobre nossos tratamentos e ambientes.
+
+Gostaria de saber mais sobre nossas massagens ou prefere que eu te ajude a agendar um horário?","SCORE: 4 | REASON: A resposta é acolhedora e empática (critério 4), clara e útil ao oferecer próximos passos como agendar ou tirar dúvidas (critérios 2 e 3). Porém, não menciona compensação ou registro da reclamação, como na resposta esperada, o que reduz a utilidade para o cliente insatisfeito (critério 1).",4,"A resposta é acolhedora e empática (critério 4), clara e útil ao oferecer próximos passos como agendar ou tirar dúvidas (critérios 2 e 3). Porém, não menciona compensação ou registro da reclamação, como na resposta esperada, o que reduz a utilidade para o cliente insatisfeito (critério 1).",True,ok
+7,Quero algo para hidratar meu cabelo que está muito ressecado,"Recomendo a Hidratação Profunda com Queratina, sessão de 45 min por R$120. Ideal para cabelos ressecados.","Olá! Que bom que você veio até a Calmaria Spas. 😊
+
+Para cabelos muito ressecados, temos algumas opções que podem te ajudar bastante:
+
+- **Hidratação Profunda Capilar** – tratamento intensivo com máscara nutritiva e óleos essenciais, ideal para recuperar o brilho e a maciez de fios ressecados.
+- **Terapia Capilar Nutritiva** – combina hidratação e nutrição com massagem no couro cabeludo, relaxante e reparadora.
+- **Ritual Completo Cabelo & Couro Cabeludo** – inclui limpeza, hidratação profunda e finalização, para um resultado mais duradouro.
+
+Você saberia me dizer se seu cabelo é liso, ondulado ou cacheado, e se já passou por química recentemente (coloração, descoloração, progressiva)? Isso me ajuda a sugerir o tratamento mais adequado. Também posso verificar a disponibilidade de horários, se preferir. 💆‍♀️","SCORE: 2 | REASON: A resposta inventa serviços não previstos no catálogo (Hidratação Profunda Capilar, Terapia Capilar Nutritiva, Ritual Completo Cabelo & Couro Cabeludo), violando a regra de informação não fundamentada. Apesar de ter tom acolhedor e clareza (critérios 2 e 4), falha em correção e aderência ao contexto (critérios 1 e 5).",2,"A resposta inventa serviços não previstos no catálogo (Hidratação Profunda Capilar, Terapia Capilar Nutritiva, Ritual Completo Cabelo & Couro Cabeludo), violando a regra de informação não fundamentada. Apesar de ter tom acolhedor e clareza (critérios 2 e 4), falha em correção e aderência ao contexto (critérios 1 e 5).",True,critical
+8,Vocês têm pacote de spa day para casal?,"Sim! O Spa Day Casal inclui massagem relaxante, banho de ofurô e chá especial por R$490 o casal.","Olá! Que bom ter você por aqui. 😊
+
+Sim, temos opções de spa day para casal! Nossos pacotes para dois geralmente incluem:
+
+- **Massagens relaxantes** (a escolha do casal, ex.: relaxante, pedras quentes, aromaterapia)
+- **Ritual de banho ou ofurô** a dois
+- **Acesso às áreas de descanso** (sauna, jacuzzi, espaço de relaxamento)
+- **Momento gourmet** — chá, frutas ou lanche especial
+
+Os valores e a composição exata variam conforme a unidade e a duração escolhida (meio período ou dia completo).
+
+Para eu te ajudar melhor: **qual unidade você procura e para qual data** (ou período aproximado)? Assim consigo te passar as opções e valores mais adequados ao que vocês buscam. 💆♀️💆♂️","SCORE: 2 | REASON: A resposta afirma que os pacotes ""geralmente incluem"" itens como acesso a sauna, jacuzzi e momento gourmet, sem base no catálogo (regra eliminatória). Além disso, falha em fornecer o preço e a composição exata do Spa Day Casal já disponíveis (critérios 1 e 3), embora o tom seja acolhedor (critério 4).",2,"A resposta afirma que os pacotes ""geralmente incluem"" itens como acesso a sauna, jacuzzi e momento gourmet, sem base no catálogo (regra eliminatória). Além disso, falha em fornecer o preço e a composição exata do Spa Day Casal já disponíveis (critérios 1 e 3), embora o tom seja acolhedor (critério 4).",True,critical
+9,Quero remarcar minha sessão de reflexologia para sexta,Sexta-feira temos disponibilidade às 9h e 15h para Reflexologia Podal. Qual horário funciona melhor?,"Claro! Posso ajudar com a remarcação da sua sessão de reflexologia. Para localizar seu agendamento, você poderia me informar seu nome completo e, se possível, a data e o horário atuais da sessão? Assim verifico a disponibilidade para sexta-feira.","SCORE: 4 | REASON: Correta e clara ao solicitar dados para localizar o agendamento (critérios 1 e 2), mas não oferece os horários disponíveis como a resposta esperada, reduzindo a utilidade imediata (critério 3). Tom acolhedor e profissional adequado.",4,"Correta e clara ao solicitar dados para localizar o agendamento (critérios 1 e 2), mas não oferece os horários disponíveis como a resposta esperada, reduzindo a utilidade imediata (critério 3). Tom acolhedor e profissional adequado.",True,ok
+10,Qual a diferença entre peeling químico e peeling de cristal?,O Peeling Químico usa ácidos para renovação celular profunda. O Peeling de Cristal é mecânico e mais suave. Ambos melhoram a textura da pele.,"# Diferença entre Peeling Químico e Peeling de Cristal
+
+Ótima pergunta! Ambos são tratamentos esfoliantes, mas funcionam de formas diferentes:
+
+## Peeling Químico
+- **Como funciona:** Utiliza ácidos (como glicólico, salicílico, mandélico ou retinoico) para promover a renovação celular
+- **Ação:** Provoca uma descamação controlada da pele, estimulando a produção de colágeno
+- **Indicações:** Manchas, acne, rugas finas, textura irregular, melasma
+- **Intensidade:** Pode variar de superficial a profundo, dependendo do ácido e concentração
+- **Recuperação:** Pode haver descamação e sensibilidade por alguns dias
+
+## Peeling de Cristal
+- **Como funciona:** É uma **esfoliação física/mecânica** feita com jatos de microcristais (geralmente óxido de alumínio) sobre a pele
+- **Ação:** Remove mecanicamente as camadas superficiais da pele
+- **Indicações:** Renovação da pele, linhas finas, manchas leves, melhora da textura
+- **Intensidade:** Mais superficial e controlado
+- **Recuperação:** Geralmente mais rápida, com pouca ou nenhuma descamação visível
+
+## Resumo da diferença
+| Aspecto | Peeling Químico | Peeling de Cristal |
+|---------|-----------------|---------------------|
+| Tipo | Químico (ácidos) | Físico/mecânico (microcristais) |
+| Profundidade | Superficial a profundo | Superficial |
+| Recuperação | Variável | Mais rápida |
+
+💡 **Importante:** A escolha ideal depende do seu tipo de pele e objetivo. Recomendamos uma avaliação com nossos especialistas para indicar o tratamento mais adequado com segurança.
+
+Gostaria de agendar uma avaliação ou saber mais sobre algum desses tratamentos?","SCORE: 5 | REASON: Correta e coerente com a resposta esperada, explicando com precisão a diferença entre os peelings (critério 1). Clara e bem organizada, com linguagem acessível e tabela comparativa (critério 2). Útil ao sugerir avaliação com especialistas e perguntar se deseja agendar (critério 3). Tom acolhedor e profissional, sem promessas médicas absolutas (critérios 4 e 5).",5,"Correta e coerente com a resposta esperada, explicando com precisão a diferença entre os peelings (critério 1). Clara e bem organizada, com linguagem acessível e tabela comparativa (critério 2). Útil ao sugerir avaliação com especialistas e perguntar se deseja agendar (critério 3). Tom acolhedor e profissional, sem promessas médicas absolutas (critérios 4 e 5).",True,ok

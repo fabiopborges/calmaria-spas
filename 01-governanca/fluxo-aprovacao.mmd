@@ -1,0 +1,18 @@
+flowchart TD
+    A([Ideia de solução de IA]) --> B[1. Proposta<br/>Área demandante + IA Champion]
+    B --> C[2. Documentação mínima<br/>Objetivo · Dados · Qualidade · Riscos]
+    C --> D{Checklist completo?}
+    D -- Não --> B
+    D -- Sim --> E{Usa dado sensível<br/>de saúde?}
+    E -- Sim --> F[Segurança de Dados<br/>parecer LGPD OBRIGATÓRIO<br/>antes da votação]
+    E -- Não --> G[Segurança de Dados<br/>parecer consultivo]
+    F --> H[3. Avaliação pelo Comitê de IA<br/>Governança · Segurança · Jurídico · Produto · Dados]
+    G --> H
+    H --> I{Decisão}
+    I -- Não aprovado --> J[Devolutiva com justificativa]
+    J --> B
+    I -- Aprovado ou com condições --> K[4. Aprovação<br/>Ata + inventário como piloto]
+    K --> L[5. Monitoramento contínuo<br/>Traces · Notas · Fallback · Incidentes]
+    L -- Incidente, queda de qualidade<br/>ou mudança na lei --> H
+    classDef seguranca fill:#f8d7da,stroke:#a4161a,stroke-width:3px,color:#000
+    class F,G seguranca

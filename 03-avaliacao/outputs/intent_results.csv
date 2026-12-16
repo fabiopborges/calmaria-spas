@@ -1,0 +1,11 @@
+id,intencao,predicted_intent,acerto_intencao
+1,recomendar_tratamento,recomendar_tratamento,1
+2,consultar_preco,consultar_preco,1
+3,agendar_horario,agendar_horario,1
+4,tirar_duvida,tirar_duvida,1
+5,cancelar_agendamento,cancelar_agendamento,1
+6,reclamar,reclamar,1
+7,recomendar_tratamento,recomendar_tratamento,1
+8,consultar_preco,others,0
+9,agendar_horario,agendar_horario,1
+10,tirar_duvida,tirar_duvida,1

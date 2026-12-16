@@ -1,0 +1,5 @@
+id,severidade,score_value,categoria,intencao
+1,critical,2,massagem,recomendar_tratamento
+2,critical,2,facial,consultar_preco
+7,critical,2,capilar,recomendar_tratamento
+8,critical,2,spa_day,consultar_preco

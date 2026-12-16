@@ -1,0 +1,36 @@
+# Avaliação automatizada e priorização de casos críticos (etapa 3)
+
+## Como rodar (a partir desta pasta)
+```bash
+python3 -m venv venv && source venv/bin/activate
+python -m pip install -r requirements.txt
+cp .env.example .env    # ou manter o .env na pasta acima
+python -m unittest tests.test_simple_score tests.test_judge_parser tests.test_thresholds
+python avaliacao.py     # cerca de 38 chamadas ao modelo
+```
+
+## O que o script faz
+Para cada uma das 10 linhas de `data/amostra_10.csv`:
+1. classifica a intenção e compara com o gabarito (`predict-intent`, `evaluation-intent`);
+2. gera a resposta e calcula o `simple_score` (`generate-answer-{idx}`);
+3. envia ao juiz, nota de 1 a 5 (`judge-answer-{idx}`); falha de parsing vira `score=0` com
+   nível ERROR, fica fora da média e vai para revisão humana.
+
+Depois do loop, `analyze-priority-cases` separa `review_cases` (≤ 3) e `critical` (≤ 2),
+regenera os críticos com o prompt `improved`, julga de novo e conta severidades e categorias
+com `Counter`.
+
+`data/amostra_10.csv` são as 10 primeiras linhas do dataset e cobrem as 6 intenções.
+
+## Arquivos
+| Caminho | Conteúdo |
+|---|---|
+| `prompts/` | classificador, juiz e as duas versões do assistente |
+| `outputs/` | resultados por linha, fila de revisão e `relatorio_avaliacao.md` |
+| `evidencias/` | análise, descrição do trace e screenshots |
+
+Uma nova execução sobrescreve `outputs/`; a análise se refere à execução indicada nela.
+
+## Modelos
+`deepseek-flash` (assistente e classificador) e `deepseek-v4-pro` (juiz), pela API compatível com
+o SDK `openai`, no lugar dos modelos OpenAI citados no enunciado.

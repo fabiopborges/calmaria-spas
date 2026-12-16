@@ -1,0 +1,4 @@
+langfuse==5.3.0
+openai==3.71.0
+python-dotenv==1.2.4
+pandas==3.1.2

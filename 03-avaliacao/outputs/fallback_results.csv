@@ -1,0 +1,26 @@
+id,pergunta,categoria,intencao,score_original,nova_resposta,novo_judge_score,novo_score_value,delta_score,sucesso
+1,Quero uma massagem relaxante para aliviar dor nas costas,massagem,recomendar_tratamento,2,"Olá! Que bom que você buscou a Calmaria Spas para cuidar de você. 💆
+
+Para alívio de dor nas costas, tenho duas boas opções:
+
+- **Massagem Terapêutica Profunda** — com foco em lombar e dorsal. Sessão de 60 min por **R$180**. É a mais indicada quando há tensão e desconforto específicos nas costas.
+- **Massagem Relaxante com Aromaterapia** — técnicas suaves com óleos essenciais de lavanda. 60 min por **R$190**. Ideal para relaxar de forma geral e aliviar o estresse.
+
+Se a dor for mais localizada e persistente, a Terapêutica Profunda costuma ser a melhor escolha. Se o objetivo for relaxamento amplo, a com Aromaterapia é uma delícia.
+
+Uma observação importante: se a dor for intensa, recorrente ou tiver origem desconhecida, vale procurar um profissional de saúde para avaliação antes de iniciar o tratamento. 🙂
+
+Qual dessas opções faz mais sentido para você? Me diga o dia e o horário de sua preferência que eu registro seu pedido — a equipe confirma a disponibilidade em seguida.","SCORE: 5 | REASON: Correta e coerente com a resposta esperada, apresentando a Massagem Terapêutica Profunda como opção principal (critério 1). Clara e útil, com sugestão de próximos passos e convite ao agendamento (critérios 2 e 3). Tom acolhedor e empático, com ressalva adequada sobre avaliação profissional sem promessa médica (critérios 4 e 5).",5,3,melhorou
+2,Quanto custa uma limpeza de pele completa?,facial,consultar_preco,2,"A Limpeza de Pele Completa custa R$150 e inclui esfoliação, extração e máscara calmante. A duração é de 90 minutos.
+
+Se quiser, posso te ajudar a escolher um horário — é só me dizer sua preferência que registro o pedido para a equipe confirmar. 😊","SCORE: 5 | REASON: Correta e clara, com informações exatas do catálogo (critérios 1 e 2). Útil ao sugerir agendamento e encaminhar à equipe (critério 3). Tom acolhedor e aderente ao contexto de spa (critérios 4 e 5).",5,3,melhorou
+7,Quero algo para hidratar meu cabelo que está muito ressecado,capilar,recomendar_tratamento,2,"Olá! Que bom te receber aqui na Calmaria Spas 💚
+
+Para cabelos ressecados, recomendo a **Hidratação Profunda com Queratina** — sessão de **45 min por R$120**. É ideal justamente para devolver maciez e brilho aos fios.
+
+Se o ressecamento for mais intenso, também temos o **Botox Capilar** (60 min por R$160), com opção de pacote de 3 sessões por R$420.
+
+Quer que eu registre seu interesse em um desses tratamentos? A equipe confirma com você o melhor horário. 😊","SCORE: 5 | REASON: Correta e aderente ao catálogo (critérios 1 e 5), clara e útil ao sugerir próximos passos (critérios 2 e 3), com tom acolhedor e empático (critério 4).",5,3,melhorou
+8,Vocês têm pacote de spa day para casal?,spa_day,consultar_preco,2,"Sim! Temos o **Spa Day Casal**, que inclui massagem relaxante, banho de ofurô e chá especial, por **R$490 o casal**.
+
+Se quiser, posso te orientar sobre os próximos passos para reservar — a equipe confirma a disponibilidade com você. 😊","SCORE: 5 | REASON: Correta e aderente ao catálogo (critérios 1 e 5), clara e útil ao sugerir próximos passos para reserva (critérios 2 e 3). Tom acolhedor e profissional.",5,3,melhorou
