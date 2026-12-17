@@ -7,6 +7,7 @@ python -m pip install -r requirements.txt
 cp .env.example .env    # ou manter o .env na pasta acima
 python -m unittest tests.test_simple_score tests.test_judge_parser tests.test_thresholds
 python avaliacao.py     # cerca de 38 chamadas ao modelo
+python avaliacao_melhorada.py  # segunda rodada, cerca de 165 chamadas
 ```
 
 ## O que o script faz
@@ -30,6 +31,14 @@ com `Counter`.
 | `evidencias/` | análise, descrição do trace e screenshots |
 
 Uma nova execução sobrescreve `outputs/`; a análise se refere à execução indicada nela.
+
+## Segunda rodada e controles
+`avaliacao_melhorada.py` avalia o prompt `improved` na amostra (3 vezes) e em perguntas fora do
+catálogo, sem alterar a primeira rodada. Saídas: `outputs/melhorada_*`.
+`src/guardrails.py` marca termos de promessa e dados de saúde para revisão humana e mascara os
+termos de saúde nos traces (o modelo recebe o texto normalmente).
+
+A frase "com resultados visíveis" foi retirada do catálogo depois da primeira rodada.
 
 ## Modelos
 `deepseek-flash` (assistente e classificador) e `deepseek-v4-pro` (juiz), pela API compatível com

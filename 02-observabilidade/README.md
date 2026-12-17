@@ -49,3 +49,7 @@ O custo só aparece se os modelos estiverem cadastrados em **Settings → Models
 - Sem avaliação automática, limiares ou fallback (MVPs 5–7)
 - Nomes e dados de saúde não são redigidos
 - O catálogo do `improved` sai das respostas esperadas do dataset
+
+## Atualização posterior aos screenshots
+Os traces novos mascaram termos de saúde como `[SAUDE]` (`src/guardrails.py`), e a frase
+"com resultados visíveis" saiu do catálogo. As evidências desta pasta são anteriores.

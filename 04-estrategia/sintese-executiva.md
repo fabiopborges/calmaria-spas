@@ -18,11 +18,11 @@ Para que esses erros tenham dono, criamos uma política de uso responsável (tra
 
 ## (c) Observabilidade
 
-Para cumprir a política, é preciso ver o que o assistente faz. Cada interação testada agora registra pergunta, resposta, versão da instrução, custo e tempo (em geral 1 a 3 segundos e menos de US$ 0,001). E-mail, CPF e telefone são apagados antes do registro; nomes e dados de saúde ainda não. O assistente usa modelos DeepSeek no lugar dos modelos OpenAI sugeridos, com o mesmo kit de programação.
+Para cumprir a política, é preciso ver o que o assistente faz. Cada interação testada agora registra pergunta, resposta, versão da instrução, custo e tempo (em geral 1 a 3 segundos e menos de US$ 0,001). E-mail, CPF e telefone são apagados antes do envio; termos de saúde conhecidos são ocultados nos registros; nomes ainda não. O assistente usa modelos DeepSeek no lugar dos modelos OpenAI sugeridos, com o mesmo kit de programação.
 
 ## (d) Avaliação e casos críticos
 
-Com os registros, a avaliação passou a ser automática: cada resposta recebe nota; 3 ou menos vai para revisão; 2 ou menos é gerada de novo. Foram 4 casos críticos, um em cada categoria (massagem, facial, cabelo e spa day). Recomendamos que toda reclamação vá para uma pessoa, qualquer que seja a nota.
+Com os registros, a avaliação passou a ser automática: cada resposta recebe nota; 3 ou menos vai para revisão; 2 ou menos é gerada de novo. Foram 4 casos críticos, um em cada categoria (massagem, facial, cabelo e spa day). Na segunda rodada, com a instrução melhorada em todas as perguntas, a nota média foi 4,8 nas 10 da amostra (3 vezes cada) e 4,7 em 25 perguntas fora do catálogo, com 1 resposta crítica em cada grupo. Na amostra o ganho é favorecido pelo catálogo; fora dela, as perguntas não envolvem preço. Na nova rodada, reclamações e mensagens com dado de saúde já vão para uma pessoa, qualquer que seja a nota.
 
 ## (e) Evolução do produto
 
@@ -42,4 +42,4 @@ Métrica principal: recomendações que viram agendamento. Ela se liga à receit
 
 ## Limites deste estudo
 
-Dados fictícios, amostra de 10 respostas e uma execução. A persona e as suposições não foram validadas com clientes.
+Dados fictícios e amostra pequena. A persona e as suposições não foram validadas com clientes.

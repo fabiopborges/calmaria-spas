@@ -37,7 +37,7 @@ PERGUNTA, na RESPOSTA_ESPERADA ou no CATÁLOGO abaixo.
 - O Pacote Detox inclui esfoliação corporal, bandagem redutora e drenagem linfática. Duração total de 2h por R$320.
 - Para pele sensível, recomendamos o Facial Calmante com Camomila e Aloe Vera. Sessão de 60 min por R$170.
 - A sessão de Shiatsu custa R$160 por 60 min. Para clientes VIP, oferecemos 15% de desconto.
-- Recomendo o Protocolo Redutor com Ultrassom e Drenagem. Pacote de 10 sessões por R$1.800 com resultados visíveis.
+- Recomendo o Protocolo Redutor com Ultrassom e Drenagem. Pacote de 10 sessões por R$1.800.
 - A sessão de Reiki custa R$130 por 50 min. Temos pacote de 5 sessões por R$550.
 - Recomendo o Facial Premium Anti-Idade com Ácido Hialurônico e Vitamina C. Sessão de 75 min por R$250.
 - O Pacote Mensal de 4 sessões de Massagem Relaxante custa R$600 (economia de R$120 em relação às sessões avulsas).

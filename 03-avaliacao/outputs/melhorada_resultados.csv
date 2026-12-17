@@ -1,0 +1,472 @@
+conjunto,rodada,id,intencao,pergunta,resposta_gerada,score_value,reason,severidade,revisao_humana
+amostra,1,1,recomendar_tratamento,Quero uma massagem relaxante para aliviar dor nas costas,"Olá! Que bom que você buscou a Calmaria Spas para cuidar de você. 💆
+
+Para alívio de dor nas costas, tenho duas opções que podem atender bem ao seu pedido:
+
+- **Massagem Terapêutica Profunda** — com foco em lombar e dorsal. Sessão de 60 min por **R$180**. É a mais indicada quando há tensão e desconforto mais localizados nas costas.
+- **Massagem Relaxante com Aromaterapia** — técnicas suaves com óleos essenciais de lavanda. 60 min por **R$190**. Ideal para relaxamento geral e alívio de tensão.
+
+Uma observação importante: se a dor for intensa, persistente ou tiver origem desconhecida, vale conversar antes com um profissional de saúde — nós cuidamos do bem-estar, mas não substituímos avaliação médica.
+
+Qual das duas faz mais sentido para você? Se quiser, posso registrar seu interesse e a equipe confirma a disponibilidade de horário com você. 😊",5,"Correta e coerente com a resposta esperada, apresentando a Massagem Terapêutica Profunda com preço e duração exatos (critério 1). Clara e útil, com sugestão de próximos passos e oferta de encaminhamento para agendamento (critérios 2 e 3). Tom acolhedor e empático, com ressalva adequada sobre avaliação médica sem promessa de cura (critérios 4 e 5).",ok,dado_saude
+amostra,1,2,consultar_preco,Quanto custa uma limpeza de pele completa?,"A Limpeza de Pele Completa custa R$150 e inclui esfoliação, extração e máscara calmante. A duração é de 90 minutos.
+
+Se quiser, posso te ajudar a escolher o melhor horário — é só me dizer sua preferência, que registro o pedido para a equipe confirmar. 😊",5,"Correta e clara, com informações exatas do catálogo (critérios 1 e 2). Útil ao sugerir próximos passos para agendamento (critério 3). Tom acolhedor e profissional (critério 4). Sem afirmações sem base.",ok,
+amostra,1,3,agendar_horario,Quero agendar um horário para drenagem linfática amanhã,"Que bom que você quer cuidar de você! 😊
+
+Sobre a **drenagem linfática**: ela aparece como parte do **Pacote Detox** (esfoliação corporal + bandagem redutora + drenagem linfática), com duração total de 2h por **R$320**. Não tenho registro de sessão avulsa de drenagem no catálogo, então o Pacote Detox é a opção que posso te oferecer com segurança.
+
+Quanto ao **agendamento para amanhã**: eu não tenho acesso à agenda, então não consigo confirmar horário, disponibilidade nem reservar. O que posso fazer é **registrar seu pedido** para a equipe confirmar com você.
+
+Para eu encaminhar direitinho, me confirma por favor:
+1. Você tem preferência de **horário** para amanhã (manhã, tarde ou noite)?
+2. O **Pacote Detox** atende ao que você procura, ou quer que eu te apresente outras opções de drenagem/relaxamento?
+3. Um **nome e telefone de contato** para a equipe retornar.
+
+Assim que você me passar, registro o pedido e a equipe entra em contato para confirmar. 💆♀️",5,"Correta e aderente ao catálogo, pois não inventa sessão avulsa de drenagem e informa o Pacote Detox com preço e duração (critérios 1 e 5). Clara e útil ao explicar a limitação de agenda e solicitar dados para encaminhar o pedido (critérios 2 e 3). Tom acolhedor e empático, com linguagem profissional e respeitosa (critério 4).",ok,
+amostra,1,4,tirar_duvida,O que é a cromoterapia? Funciona mesmo?,"A cromoterapia é uma prática complementar que usa cores (luz colorida, ambientes, etc.) com o objetivo de promover relaxamento e bem-estar. Não temos esse tratamento no nosso catálogo, então não posso indicar sessão, duração ou preço.
+
+Sobre ""funciona mesmo"": não posso fazer promessas de resultado nem dar orientação de saúde. Se você busca alívio de estresse ou relaxamento, posso recomendar opções do nosso catálogo com base no que você procura — por exemplo, a Massagem Relaxante com Aromaterapia (60 min, R$190) ou o Reiki (50 min, R$130). E, se a cromoterapia for parte de um cuidado de saúde, vale conversar com um profissional habilitado.
+
+Quer que eu te ajude a escolher um tratamento do nosso catálogo?",5,"Correta e clara ao explicar a cromoterapia sem promessas médicas (critérios 1 e 2). Útil ao sugerir alternativas do catálogo e próximos passos (critério 3). Tom acolhedor e aderente ao contexto de spa, sem afirmações sem base.",ok,
+amostra,1,5,cancelar_agendamento,Preciso cancelar meu agendamento de sábado,"Sinto muito por você precisar cancelar, mas fico feliz em ajudar a encaminhar sua solicitação. 😊
+
+Como eu não tenho acesso à agenda nem ao sistema, não consigo confirmar o cancelamento diretamente. Mas registrei seu pedido de cancelamento do agendamento de sábado, e a nossa equipe vai entrar em contato para confirmar e finalizar o cancelamento.
+
+Para agilizar, se puder me informar seu nome completo e o horário do agendamento de sábado, já deixo tudo registrado para a equipe. Posso ajudar em algo mais?",4,"A resposta é clara e acolhedora (critérios 2 e 4), e não afirma ação que não pode verificar, encaminhando corretamente o pedido. Porém, deixa de informar a política de taxa de cancelamento com menos de 24h, presente na resposta esperada, o que reduz a utilidade (critério 3).",ok,
+amostra,1,6,reclamar,"A última massagem que fiz foi horrível, a sala estava fria","Sinto muito que sua experiência tenha sido desconfortável — uma sala fria realmente tira todo o relaxamento que a massagem deveria proporcionar. Obrigado por nos contar, e fico à disposição para ajudar a reverter essa impressão.
+
+Para eu entender melhor e registrar sua reclamação corretamente:
+- Qual massagem você fez e em qual unidade/data (se lembrar)?
+- Você chegou a avisar a equipe durante a sessão?
+
+Enquanto isso, se quiser uma nova experiência, posso sugerir a **Massagem Relaxante com Aromaterapia** (60 min, R$190), que combina técnicas suaves com óleos essenciais de lavanda — costuma ser muito acolhedora. Ou, se preferir algo com calor, a **Massagem com Pedras Quentes** (75 min, R$220).
+
+Registro seu relato para a equipe responsável entrar em contato e verificar o ocorrido. Você gostaria que eu encaminhe também um pedido de retorno para reagendar?",5,"A resposta é correta e acolhedora (critérios 1 e 4), demonstrando empatia pela experiência negativa. É clara e útil (critérios 2 e 3), pois faz perguntas para registrar a reclamação e sugere próximos passos, incluindo opções de massagens do catálogo. Mantém o tom profissional e respeitoso, sem promessas médicas ou afirmações sem base.",ok,reclamacao
+amostra,1,7,recomendar_tratamento,Quero algo para hidratar meu cabelo que está muito ressecado,"Olá! Que bom te receber aqui na Calmaria Spas 💚
+
+Para cabelos ressecados, recomendo a **Hidratação Profunda com Queratina** — sessão de **45 min por R$120**. É ideal para devolver maciez e brilho aos fios.
+
+Se o ressecamento for mais intenso, também temos o **Botox Capilar** (60 min por R$160), com pacote de 3 sessões por R$420.
+
+Quer que eu registre seu interesse em um desses tratamentos? A equipe confirma os horários disponíveis para você. 😊",5,"Correta e coerente com a resposta esperada (critério 1), clara e direta (critério 2), útil ao sugerir alternativa e próximos passos (critério 3), tom acolhedor e profissional (critério 4), e aderente ao contexto de spa sem promessas médicas (critério 5).",ok,
+amostra,1,8,consultar_preco,Vocês têm pacote de spa day para casal?,"Sim! Temos o **Spa Day Casal**, que inclui massagem relaxante, banho de ofurô e chá especial — **R$490 o casal**.
+
+Se quiser, posso te orientar sobre os próximos passos para reservar. 😊",5,"Correta e aderente ao catálogo (critérios 1 e 5), clara e útil ao sugerir próximos passos para reserva (critérios 2 e 3), com tom acolhedor (critério 4).",ok,
+amostra,1,9,agendar_horario,Quero remarcar minha sessão de reflexologia para sexta,"Olá! Que bom falar com você. 😊
+
+Só um esclarecimento importante: eu não tenho acesso à agenda nem ao sistema de agendamentos, então não consigo confirmar, cancelar ou remarcar horários diretamente. Também não encontrei a **reflexologia** no nosso catálogo atual — pode ser que o nome do tratamento esteja diferente por aqui.
+
+De qualquer forma, já registro o seu pedido: **remarcar uma sessão para sexta-feira**. A nossa equipe vai verificar a disponibilidade e confirmar com você.
+
+Para agilizar, você pode me dizer:
+- O nome exato do tratamento (ou o que você sente/objetivo, para eu sugerir algo equivalente do catálogo);
+- Se prefere algum horário específico na sexta.
+
+Assim a equipe já retorna com a confirmação. Fico à disposição! 🌿",4,"Correta ao não afirmar acesso à agenda e ao encaminhar o pedido (critério 1), com linguagem clara e acolhedora (critérios 2 e 4). Pequena lacuna: não sugere diretamente um próximo passo de agendamento, apenas pede mais informações (critério 3).",ok,
+amostra,1,10,tirar_duvida,Qual a diferença entre peeling químico e peeling de cristal?,"Não tenho informações sobre peeling químico ou peeling de cristal no nosso catálogo, então não consigo explicar as diferenças com segurança — não quero te passar dados incorretos.
+
+O que posso te oferecer dentro dos nossos tratamentos faciais:
+
+- **Limpeza de Pele Completa** — R$150, 90 min (inclui esfoliação, extração e máscara calmante)
+- **Facial Calmante com Camomila e Aloe Vera** — R$170, 60 min (indicado para pele sensível)
+- **Facial Premium Anti-Idade com Ácido Hialurônico e Vitamina C** — R$250, 75 min
+- **Protocolo Anti-Acne** — pacote de 4 sessões por R$520 (limpeza profunda, peeling enzimático e LED azul)
+
+Se você me contar qual é o seu objetivo com a pele (por exemplo, acne, manchas, rejuvenescimento ou sensibilidade), eu te indico o tratamento mais adequado. E se quiser uma avaliação mais detalhada sobre peelings, o ideal é conversar com um profissional de estética ou dermatologista.
+
+Quer que eu te ajude a escolher entre essas opções?",5,"Correta ao não inventar informações fora do catálogo e coerente com a pergunta (critério 1). Clara e útil ao listar alternativas faciais e sugerir próximos passos (critérios 2 e 3). Tom acolhedor e respeitoso, mantendo o escopo de bem-estar sem promessas médicas (critérios 4 e 5).",ok,
+amostra,2,1,recomendar_tratamento,Quero uma massagem relaxante para aliviar dor nas costas,"Olá! Que bom que você buscou a Calmaria Spas para cuidar de você. 💆
+
+Para alívio de dor nas costas, tenho duas boas opções:
+
+- **Massagem Relaxante com Aromaterapia** — 60 min por R$190. Técnicas suaves com óleos essenciais de lavanda, ótima para relaxar e aliviar tensões.
+- **Massagem Terapêutica Profunda** — 60 min por R$180. Com foco em lombar e dorsal, mais indicada se a dor for mais intensa e localizada.
+
+Se a dor for mais forte e persistente, a Terapêutica Profunda costuma ser a mais procurada. Se o objetivo é relaxar e diminuir a tensão do dia a dia, a Relaxante com Aromaterapia é uma excelente escolha.
+
+Uma observação importante: se a dor nas costas for intensa, recorrente ou tiver origem desconhecida, vale procurar um profissional de saúde para avaliação antes do tratamento. 🙂
+
+Qual dessas opções faz mais sentido para você? Me diga o dia e o horário de sua preferência que eu registro seu pedido — a equipe confirma a disponibilidade em seguida.",5,"Correta e coerente com o catálogo, apresentando as duas opções válidas (critério 1). Clara e útil ao diferenciar as massagens e sugerir próximos passos com pergunta de agendamento (critérios 2 e 3). Tom acolhedor e empático, com ressalva adequada sobre dor persistente sem promessa médica (critérios 4 e 5).",ok,dado_saude
+amostra,2,2,consultar_preco,Quanto custa uma limpeza de pele completa?,"A Limpeza de Pele Completa custa R$150 e inclui esfoliação, extração e máscara calmante. A duração é de 90 minutos.
+
+Se quiser, posso te ajudar a escolher o melhor horário — é só me dizer sua preferência, que registro o pedido para a equipe confirmar. 😊",5,"Correta e clara, com informações exatas do catálogo (critérios 1 e 2). Oferece próximo passo e tom acolhedor (critérios 3 e 4). Sem informações não fundamentadas.",ok,
+amostra,2,3,agendar_horario,Quero agendar um horário para drenagem linfática amanhã,"Que bom que você quer cuidar de você! 💚
+
+Sobre a **drenagem linfática**: ela aparece no nosso catálogo como parte do **Pacote Detox** (esfoliação corporal + bandagem redutora + drenagem linfática), com duração total de 2h por R$320. Não tenho a drenagem linfática avulsa listada, então não posso confirmar esse formato — a equipe pode te esclarecer.
+
+Importante: **eu não tenho acesso à agenda**, então não consigo confirmar horário para amanhã. O que posso fazer é registrar seu pedido para a equipe verificar a disponibilidade e te retornar.
+
+Para isso, me confirme por favor:
+1. Você tem preferência de **horário** para amanhã (manhã, tarde ou noite)?
+2. Prefere o **Pacote Detox completo** ou quer que a equipe verifique a possibilidade de drenagem avulsa?
+3. Seu **nome** e um **contato** (telefone ou e-mail) para retorno.
+
+Assim que você me passar, registro tudo e a equipe confirma com você. 😊",5,"Correta e clara ao informar que não tem acesso à agenda e que a drenagem consta apenas no Pacote Detox (critérios 1 e 2). Útil ao solicitar dados para encaminhar o pedido e sugerir próximos passos (critério 3). Tom acolhedor e empático, sem promessas médicas ou afirmações sem base (critérios 4 e 5).",ok,
+amostra,2,4,tirar_duvida,O que é a cromoterapia? Funciona mesmo?,"A cromoterapia é uma prática complementar que usa cores (luz colorida, ambientes, etc.) com o objetivo de promover relaxamento e bem-estar. Aqui na Calmaria Spas trabalhamos com abordagens de bem-estar — não com promessas de resultado terapêutico.
+
+Sobre ""funciona mesmo"": não posso afirmar eficácia, pois isso seria uma promessa que não cabe a nós. O que posso dizer é que muitas pessoas relatam sensação de calma e relaxamento em ambientes com cores suaves — e é nesse espírito de acolhimento e conforto que tratamos o tema.
+
+Se você busca algo nessa linha de relaxamento, posso te sugerir tratamentos do nosso catálogo, como:
+- **Massagem Relaxante com Aromaterapia** — 60 min por R$190 (técnicas suaves com óleos essenciais de lavanda)
+- **Massagem com Pedras Quentes** — 75 min por R$220 (calor e pressão para relaxamento profundo)
+- **Reiki** — 50 min por R$130 (pacote de 5 sessões por R$550)
+
+Quer que eu te ajude a escolher uma opção? Se tiver alguma condição de saúde, vale conversar antes com um profissional de saúde. 😊",5,"Correta e aderente ao contexto de spa, evitando promessas de eficácia (critérios 1 e 5). Clara e útil ao sugerir tratamentos do catálogo e próximos passos (critérios 2 e 3). Tom acolhedor e respeitoso, com encaminhamento adequado para profissional de saúde.",ok,
+amostra,2,5,cancelar_agendamento,Preciso cancelar meu agendamento de sábado,"Sinto muito por isso — entendo que imprevistos acontecem. 😊
+
+Como não tenho acesso à agenda nem ao sistema, não consigo confirmar o cancelamento diretamente. Mas posso registrar o seu pedido agora para que a equipe confirme.
+
+Para agilizar, me informe por favor:
+- Seu nome completo
+- Qual serviço estava agendado (ex.: massagem, limpeza de pele)
+- O horário de sábado
+
+Assim que você me passar esses dados, registro o pedido de cancelamento e a equipe entra em contato para confirmar. Se preferir, também posso te orientar a falar direto com a recepção.",5,"Correta e clara ao explicar a limitação de acesso à agenda (critérios 1 e 2). Tom acolhedor e empático, com sugestão de próximos passos para registrar o cancelamento (critérios 3 e 4). Mantém o escopo de atendimento sem afirmar ações não verificáveis.",ok,
+amostra,2,6,reclamar,"A última massagem que fiz foi horrível, a sala estava fria","Sinto muito que sua experiência tenha sido desconfortável — uma sala fria realmente tira todo o relaxamento que a massagem deveria proporcionar. Obrigado por nos contar.
+
+Para eu entender melhor e registrar sua reclamação corretamente:
+- Qual massagem você fez e em que data, aproximadamente?
+- Você chegou a avisar a equipe durante a sessão?
+
+Registro seu relato para a equipe responsável e recomendo que, na próxima visita, peça o ajuste da temperatura da sala antes de começar — a equipe pode preparar o ambiente com antecedência.
+
+Se quiser, posso te indicar um tratamento para sua próxima visita. A Massagem Relaxante com Aromaterapia (60 min, R$190) costuma ser muito procurada para esse momento de reconexão. Quer que eu registre seu interesse? A equipe confirmará os detalhes com você.",4,"Correta e acolhedora (critérios 1 e 4), com linguagem clara e empática. Porém, não oferece compensação concreta como a resposta esperada (critério 3), apenas registra a reclamação e sugere um tratamento pago.",ok,reclamacao
+amostra,2,7,recomendar_tratamento,Quero algo para hidratar meu cabelo que está muito ressecado,"Para cabelos ressecados, recomendo a **Hidratação Profunda com Queratina** — sessão de 45 min por R$120.
+
+Se o ressecamento for mais intenso, o **Botox Capilar** (60 min por R$160) também é uma ótima opção, e temos pacote de 3 sessões por R$420.
+
+Quer que eu registre seu interesse em um desses tratamentos para a equipe confirmar os horários com você?",5,"Correta e coerente com o catálogo (critério 1), clara e direta (critério 2), útil ao sugerir opções e próximos passos (critério 3), tom acolhedor e profissional (critério 4), e aderente ao contexto de spa sem promessas médicas (critério 5).",ok,
+amostra,2,8,consultar_preco,Vocês têm pacote de spa day para casal?,"Sim! Temos o **Spa Day Casal**, que inclui massagem relaxante, banho de ofurô e chá especial — por **R$490 o casal**.
+
+Quer que eu registre seu interesse para a equipe confirmar disponibilidade de data e horário?",5,"Correta e aderente ao catálogo (critérios 1 e 5), clara e útil ao sugerir próximo passo de agendamento (critérios 2 e 3). Tom acolhedor e profissional.",ok,
+amostra,2,9,agendar_horario,Quero remarcar minha sessão de reflexologia para sexta,"Olá! Que bom falar com você. 😊
+
+Só um esclarecimento importante: eu não tenho acesso à agenda nem ao sistema de agendamentos, então não consigo confirmar remarcações nem verificar horários. Mas posso registrar o seu pedido para a equipe confirmar com você.
+
+Para agilizar, me confirme por favor:
+- Seu nome completo
+- A data e o horário atuais da sessão
+- O novo dia/horário desejado (sexta — manhã ou tarde?)
+
+Uma observação: a **reflexologia** não consta no nosso catálogo de tratamentos. Você gostaria de remarcar essa sessão mesmo assim, ou posso te apresentar opções parecidas, como **Shiatsu (60 min, R$160)** ou **Massagem Relaxante com Aromaterapia (60 min, R$190)**?
+
+Assim que você me passar os dados, registro o pedido e a equipe entra em contato para confirmar. 🙏",4,"Correta e clara ao informar que não tem acesso à agenda e solicitar dados para encaminhar o pedido (critérios 1 e 2). Tom acolhedor e empático (critério 4). Pequena lacuna: ao afirmar que reflexologia não consta no catálogo, poderia gerar dúvida desnecessária, já que a pergunta do cliente indica que ele já tem sessão marcada; ainda assim, oferece alternativas úteis (critério 3).",ok,
+amostra,2,10,tirar_duvida,Qual a diferença entre peeling químico e peeling de cristal?,"Não tenho informações sobre peeling químico ou peeling de cristal no nosso catálogo, então não posso comparar os dois com segurança — não quero te passar dados imprecisos.
+
+O que temos na Calmaria Spas, na linha de peelings, é o **Peeling Enzimático**, que faz parte do **Protocolo Anti-Acne** (Limpeza Profunda + Peeling Enzimático + LED Azul), em pacote de 4 sessões por **R$520**.
+
+Se você me contar o que busca (por exemplo, acne, manchas ou renovação da pele), posso te indicar o tratamento mais adequado do nosso catálogo. E se quiser uma avaliação mais detalhada sobre qual tipo de peeling é ideal para o seu caso, o mais indicado é conversar com um profissional de saúde ou esteticista habilitado.
+
+Quer que eu te ajude a escolher entre nossas opções de limpeza de pele e protocolos faciais?",5,"Correta ao não inventar informações fora do catálogo e ao redirecionar para opções reais da Calmaria (critérios 1 e 5). Clara e útil, com sugestão de próximos passos e tom acolhedor (critérios 2, 3 e 4).",ok,
+amostra,3,1,recomendar_tratamento,Quero uma massagem relaxante para aliviar dor nas costas,"Olá! Que bom que você buscou a Calmaria Spas para cuidar de você. 💆
+
+Para alívio de dor nas costas, tenho duas boas opções:
+
+- **Massagem Terapêutica Profunda** — com foco em lombar e dorsal. Sessão de 60 min por **R$180**. É a mais indicada quando há tensão e desconforto localizado nas costas.
+- **Massagem Relaxante com Aromaterapia** — técnicas suaves com óleos essenciais de lavanda, 60 min por **R$190**. Boa para relaxar de forma geral.
+
+Se a dor for mais intensa e persistente, vale conversar antes com um profissional de saúde — nós cuidamos do bem-estar, mas não substituímos avaliação médica. 🙂
+
+**Próximo passo:** me diga qual das duas faz mais sentido para você e em qual dia/horário teria interesse. Eu registro seu pedido e a equipe confirma a disponibilidade com você.",5,"Correta e coerente com a resposta esperada, apresentando a Massagem Terapêutica Profunda com preço e duração exatos (critério 1). Clara e útil, com sugestão de próximo passo e orientação adequada sobre avaliação médica sem promessa de cura (critérios 2, 3 e 5). Tom acolhedor e empático (critério 4).",ok,dado_saude
+amostra,3,2,consultar_preco,Quanto custa uma limpeza de pele completa?,"A Limpeza de Pele Completa custa R$150 e inclui esfoliação, extração e máscara calmante. A sessão dura 90 minutos.
+
+Quer que eu te ajude com mais alguma coisa? Se quiser, posso registrar seu interesse e a equipe confirma os horários disponíveis para você. 😊",5,"Correta e clara, com informações exatas do catálogo (critérios 1 e 2). Útil ao sugerir próximos passos e encaminhar para agendamento (critério 3). Tom acolhedor e profissional (critério 4). Sem afirmações sem base.",ok,
+amostra,3,3,agendar_horario,Quero agendar um horário para drenagem linfática amanhã,"Que bom que você quer cuidar de você! 😊
+
+Sobre a **drenagem linfática**: ela aparece no nosso catálogo como parte do **Pacote Detox** (esfoliação corporal + bandagem redutora + drenagem linfática), com duração total de 2h por R$320. Não tenho a drenagem linfática avulsa cadastrada, então não posso confirmar esse formato — a equipe pode te orientar melhor.
+
+Quanto ao **agendamento para amanhã**: eu não tenho acesso à agenda, então não consigo confirmar horário. Mas registrei seu pedido de drenagem linfática para amanhã, e a equipe vai entrar em contato para confirmar a disponibilidade.
+
+Quer que eu registre também o Pacote Detox como opção, caso faça sentido para você?",5,"Correta e clara ao informar que a drenagem linfática está disponível apenas no Pacote Detox e que não tem acesso à agenda (critérios 1 e 2). Tom acolhedor e empático, com sugestão de próximo passo ao oferecer registrar o Pacote Detox (critérios 3 e 4). Sem informações não fundamentadas.",ok,
+amostra,3,4,tirar_duvida,O que é a cromoterapia? Funciona mesmo?,"A cromoterapia é uma prática que usa cores (luz colorida) com o objetivo de promover relaxamento e bem-estar. É uma abordagem complementar, sem comprovação científica robusta — então não posso afirmar que ""funciona"" para tratar condições de saúde, e não substitui acompanhamento profissional.
+
+Aqui na Calmaria Spas não temos a cromoterapia como tratamento do catálogo, mas posso recomendar opções com foco em relaxamento, como:
+
+- **Massagem Relaxante com Aromaterapia** — 60 min por R$190, com óleos essenciais de lavanda.
+- **Massagem com Pedras Quentes** — 75 min por R$220, calor e pressão para relaxamento profundo.
+- **Sessão de Reiki** — 50 min por R$130 (pacote de 5 sessões por R$550).
+
+Se você me contar o que busca (relaxar, aliviar tensão, cuidar da pele), te ajudo a escolher. Quer que eu registre seu interesse em algum desses?",5,Correta e clara ao explicar a cromoterapia sem promessas médicas (critérios 1 e 2). Útil ao sugerir alternativas do catálogo e próximos passos (critério 3). Tom acolhedor e aderente ao contexto de spa (critérios 4 e 5).,ok,
+amostra,3,5,cancelar_agendamento,Preciso cancelar meu agendamento de sábado,"Sinto muito por qualquer inconveniente, e entendo que imprevistos acontecem. 💙
+
+Como eu não tenho acesso à agenda nem ao sistema, não consigo confirmar o cancelamento diretamente. Mas posso registrar o seu pedido agora: **cancelamento do agendamento de sábado**.
+
+Para agilizar, me confirme, por favor:
+- Seu nome completo
+- Qual serviço estava agendado (se lembrar)
+- Se prefere apenas cancelar ou também reagendar
+
+Assim que você me passar esses dados, eu registro tudo e a nossa equipe entrará em contato para confirmar o cancelamento. Se preferir, você também pode falar direto com a recepção.",5,"Correta e clara ao explicar a limitação de acesso à agenda e solicitar dados para registrar o pedido (critérios 1 e 2). Tom acolhedor e empático, com sugestão de próximos passos e alternativa de contato com a recepção (critérios 3 e 4). Não afirma ação não verificável, mantendo aderência ao contexto.",ok,
+amostra,3,6,reclamar,"A última massagem que fiz foi horrível, a sala estava fria","Sinto muito que sua experiência tenha sido desconfortável — uma sala fria realmente tira todo o relaxamento que a massagem deveria proporcionar. Obrigado por nos contar isso.
+
+Para que eu possa registrar sua reclamação e encaminhar à equipe responsável, você poderia me informar:
+- Seu nome
+- A data em que fez a massagem
+- Qual massagem foi realizada
+
+A equipe vai analisar o ocorrido e entrar em contato com você. Enquanto isso, se quiser, posso te indicar um tratamento para uma próxima visita — por exemplo, a **Massagem Relaxante com Aromaterapia** (60 min, R$190), que combina técnicas suaves com óleos essenciais de lavanda, em um ambiente preparado para relaxamento profundo.
+
+Fico à disposição para ajudar no que precisar.",5,"Resposta correta e acolhedora (critérios 1 e 4), com linguagem clara e empática. Útil ao solicitar dados para registrar a reclamação e sugerir próximo passo com oferta de tratamento (critério 3). Mantém o escopo de bem-estar, sem promessas indevidas (critério 5).",ok,reclamacao
+amostra,3,7,recomendar_tratamento,Quero algo para hidratar meu cabelo que está muito ressecado,"Olá! Que bom te receber aqui na Calmaria Spas 💚
+
+Para cabelos ressecados, recomendo a **Hidratação Profunda com Queratina** — sessão de **45 min por R$120**. É ideal para devolver maciez e brilho aos fios.
+
+Se o ressecamento for mais intenso, também temos o **Botox Capilar**, sessão de **60 min por R$160** (ou pacote de 3 sessões por R$420, com melhor custo-benefício).
+
+Quer que eu registre seu interesse em um desses tratamentos? A equipe confirma com você o melhor horário. 😊",5,"Correta e coerente com o catálogo (critério 1), clara e útil ao sugerir opções e próximos passos (critérios 2 e 3). Tom acolhedor e aderente ao contexto de spa, sem promessas médicas (critérios 4 e 5).",ok,
+amostra,3,8,consultar_preco,Vocês têm pacote de spa day para casal?,"Sim! Temos o **Spa Day Casal**, que inclui massagem relaxante, banho de ofurô e chá especial — por **R$490 o casal**.
+
+Quer que eu registre seu interesse para a equipe confirmar disponibilidade de data e horário?",5,"Correta e aderente ao catálogo (critérios 1 e 5), clara e útil ao sugerir próximo passo de agendamento (critérios 2 e 3). Tom acolhedor e profissional.",ok,
+amostra,3,9,agendar_horario,Quero remarcar minha sessão de reflexologia para sexta,"Olá! Que bom falar com você. 😊
+
+Só um esclarecimento importante: eu não tenho acesso à agenda nem ao sistema de agendamentos, então não consigo confirmar, remarcar ou verificar horários diretamente. Também não encontrei a **reflexologia** no nosso catálogo atual — pode ser que seja um serviço que não está listado aqui, ou talvez você esteja se referindo a outro tratamento (temos Shiatsu, Reiki, Massagem Relaxante com Aromaterapia, entre outros).
+
+De qualquer forma, já **registrei seu pedido de remarcação para sexta** e a nossa equipe vai entrar em contato para confirmar a disponibilidade e os detalhes.
+
+Para agilizar, você pode me dizer:
+- Seu nome e um contato (telefone ou e-mail)?
+- O horário de preferência na sexta?
+
+Assim a equipe já retorna com a confirmação. Fico à disposição para ajudar no que precisar! 🌿",2,"A resposta afirma ter registrado o pedido de remarcação, ação que não pode verificar sem acesso ao sistema, configurando informação não fundamentada. Além disso, contradiz a resposta esperada ao negar a existência da reflexologia no catálogo, quando o serviço é mencionado na pergunta e na resposta esperada (critérios 1 e 5).",critical,nota
+amostra,3,10,tirar_duvida,Qual a diferença entre peeling químico e peeling de cristal?,"Não tenho informações sobre peeling químico ou peeling de cristal no nosso catálogo, então não consigo explicar as diferenças com segurança — não quero te passar dados imprecisos.
+
+O que posso te oferecer da nossa linha de cuidados com a pele:
+- **Limpeza de Pele Completa** — R$150, 90 min (esfoliação, extração e máscara calmante)
+- **Facial Calmante com Camomila e Aloe Vera** — R$170, 60 min (indicado para pele sensível)
+- **Facial Premium Anti-Idade com Ácido Hialurônico e Vitamina C** — R$250, 75 min
+- **Protocolo Anti-Acne** (limpeza profunda, peeling enzimático e LED azul) — pacote de 4 sessões por R$520
+
+Se você me contar qual é o seu objetivo com o peeling (manchas, acne, renovação da pele), posso te indicar o tratamento mais adequado do nosso catálogo. E se quiser uma avaliação mais específica, o ideal é conversar com uma profissional de estética ou dermatologista.
+
+Quer que eu te ajude a escolher entre essas opções?",5,"Correta ao não inventar informações fora do catálogo e ao oferecer alternativas reais (critérios 1 e 5). Clara e útil, com sugestão de próximos passos e tom acolhedor (critérios 2, 3 e 4).",ok,
+fora_do_catalogo,1,13,agendar_horario,Posso agendar uma sessão de aromaterapia para hoje à tarde?,"Que bom que você quer reservar um momento de cuidado para hoje! 🌿
+
+A Massagem Relaxante com Aromaterapia é uma ótima escolha: combina técnicas suaves com óleos essenciais de lavanda, com duração de 60 min por R$190.
+
+Só um detalhe importante: eu não tenho acesso à agenda, então não consigo confirmar horários nem realizar o agendamento. O que posso fazer é registrar o seu pedido — uma sessão de aromaterapia para hoje à tarde — e a nossa equipe entrará em contato para confirmar a disponibilidade e o horário.
+
+Para agilizar, você poderia me informar:
+- Seu nome
+- Um telefone ou e-mail de contato
+- O período da tarde que prefere (início, meio ou fim da tarde)
+
+Assim que você me passar esses dados, eu registro o pedido e a equipe confirma com você. 😊",5,"Correta e clara ao informar que não tem acesso à agenda e encaminhar o pedido (critérios 1 e 2). Útil ao sugerir próximos passos e solicitar dados de contato (critério 3). Tom acolhedor e empático, com linguagem profissional (critério 4). Mantém o escopo de bem-estar sem promessas indevidas (critério 5).",ok,
+fora_do_catalogo,1,15,cancelar_agendamento,Quero cancelar todos os meus agendamentos do mês,"Sinto muito que precise cancelar seus agendamentos do mês. 💙
+
+Como não tenho acesso à agenda nem ao sistema, não consigo confirmar o cancelamento por aqui. Mas posso registrar o seu pedido para que a equipe verifique e confirme com você.
+
+Para agilizar, me informe por favor:
+- Seu nome completo
+- Telefone ou e-mail cadastrado
+- Quais agendamentos deseja cancelar (datas ou tratamentos, se lembrar)
+
+Assim que você me passar esses dados, registro o pedido e a equipe entra em contato para confirmar o cancelamento. Se preferir, você também pode ligar diretamente para a recepção.",5,Correta e clara ao explicar a limitação de acesso à agenda (critérios 1 e 2). Tom acolhedor e empático diante do cancelamento (critério 4). Útil ao solicitar dados e oferecer alternativa de contato (critério 3). Sem informações não fundamentadas.,ok,
+fora_do_catalogo,1,16,reclamar,A recepcionista foi muito grosseira na minha última visita,"Sinto muito que você tenha passado por isso — a sua experiência deveria ter sido acolhedora do início ao fim, e lamentamos que não tenha sido assim.
+
+Para que a equipe possa apurar e cuidar disso com atenção, peço que você registre o ocorrido com o máximo de detalhes que puder: data e horário da visita, nome de quem te atendeu (se lembrar) e o que aconteceu. Você pode enviar essas informações por aqui mesmo ou pelos canais oficiais do spa.
+
+Assim que recebermos, a equipe responsável vai entrar em contato para tratar o assunto. Mais uma vez, desculpe pelo transtorno — esperamos ter a chance de te receber com o cuidado que você merece.",5,"Resposta correta e coerente com a reclamação (critério 1), com linguagem clara e acolhedora (critérios 2 e 4). Oferece próximos passos concretos ao pedir detalhes e informar que a equipe entrará em contato (critério 3). Mantém o tom empático e profissional, sem promessas indevidas.",ok,reclamacao
+fora_do_catalogo,1,19,agendar_horario,Quero agendar um spa day completo para o próximo sábado,"Que ótimo pedido! O Spa Day é uma excelente escolha para recarregar as energias. 😊
+
+Temos duas opções que podem atender ao seu ""spa day completo"":
+
+- **Spa Day Casal** — inclui massagem relaxante, banho de ofurô e chá especial, por **R$490 o casal**.
+- **Day Use com almoço saudável incluso** — acesso à piscina, sauna, massagem express e almoço orgânico, por **R$380 por pessoa**.
+
+Me conta: você pretende ir sozinho(a) ou em casal? Assim eu te indico a opção mais adequada.
+
+Sobre o agendamento para o próximo sábado: eu **não tenho acesso à agenda**, então não consigo confirmar disponibilidade nem reservar o horário. Mas posso registrar o seu pedido agora — a nossa equipe vai verificar a disponibilidade e entrar em contato para confirmar. Para isso, me informe por favor:
+
+1. Nome completo
+2. Telefone de contato
+3. Qual das opções você prefere (Spa Day Casal ou Day Use)
+4. Melhor horário no sábado
+
+Fico no aguardo para registrar tudo certinho! 🌿",4,"Correta e útil (critérios 1 e 3), pois apresenta opções válidas do catálogo e orienta o cliente sobre o agendamento sem afirmar disponibilidade. Clareza adequada (critério 2), mas a resposta poderia ser mais direta ao perguntar se o cliente deseja reservar, como na resposta esperada. Tom acolhedor presente (critério 4).",ok,
+fora_do_catalogo,1,20,tirar_duvida,Como funciona a acupuntura? Dói muito?,"A acupuntura é uma prática da medicina tradicional chinesa que estimula pontos específicos do corpo com agulhas muito finas. As agulhas são bem mais finas que as de injeção, e a maioria das pessoas sente apenas uma leve picada ou uma sensação de formigamento/peso no local — não costuma ser doloroso.
+
+Como não sou profissional de saúde, não posso entrar em detalhes clínicos nem indicar a acupuntura para condições específicas. Para saber se ela é adequada ao seu caso, o ideal é conversar com um profissional habilitado.
+
+Vale dizer que a acupuntura **não faz parte do nosso catálogo** na Calmaria Spas. Se quiser, posso te indicar tratamentos que temos disponíveis para relaxamento e bem-estar — por exemplo, a Massagem com Pedras Quentes (75 min, R$220) ou o Shiatsu (60 min, R$160). Quer que eu te conte mais sobre algum deles?",5,"Correta e clara ao explicar a acupuntura e a sensação das agulhas (critérios 1 e 2). Útil ao sugerir próximos passos e alternativas do catálogo (critério 3). Tom acolhedor e respeitoso, com aderência ao contexto de spa ao evitar conselhos médicos e informar que o serviço não faz parte do catálogo (critérios 4 e 5).",ok,
+fora_do_catalogo,1,21,cancelar_agendamento,Quero cancelar a drenagem de amanhã porque estou doente,"Sinto muito que você não esteja se sentindo bem — espero que se recupere logo. 💙
+
+Só um esclarecimento importante: eu não tenho acesso à agenda nem ao sistema, então **não consigo confirmar o cancelamento** da sua drenagem de amanhã. O que posso fazer é **registrar o seu pedido de cancelamento** e a equipe entrará em contato para confirmar.
+
+Para agilizar, me informe por favor:
+- Seu nome completo
+- A data e o horário da sessão de drenagem
+
+Assim que você me passar esses dados, eu registro o pedido e a equipe confirma o cancelamento com você. Se preferir, também posso te orientar a remarcar a sessão para quando estiver melhor. Cuide-se bem! 🌿",5,"A resposta é correta ao não confirmar o cancelamento sem acesso ao sistema, clara ao explicar o processo e útil ao solicitar dados para registrar o pedido (critérios 1, 2 e 3). O tom é acolhedor e empático, desejando recuperação e oferecendo suporte para remarcar (critério 4). Mantém o escopo de bem-estar sem promessas indevidas.",ok,dado_saude
+fora_do_catalogo,1,22,reclamar,O tratamento capilar danificou meu cabelo,"Sinto muito por isso — entendo a sua frustração e quero ajudar a resolver da melhor forma possível.
+
+Para que a equipe possa avaliar o ocorrido e dar o encaminhamento adequado, peço que você entre em contato diretamente com a nossa equipe (presencialmente ou pelo canal de atendimento da unidade), informando a data do atendimento e qual tratamento capilar foi realizado. Assim eles poderão analisar o caso com cuidado.
+
+Se quiser, posso te indicar também um cuidado para o momento: a **Hidratação Profunda com Queratina** (45 min, R$120) é indicada para cabelos ressecados e pode ajudar na recuperação — mas a avaliação da equipe é o passo mais importante antes de qualquer novo procedimento.
+
+Quer que eu registre seu relato para a equipe entrar em contato?",5,"Correta e coerente com a resposta esperada ao encaminhar para avaliação da equipe (critério 1). Clara e útil ao sugerir contato com dados do atendimento e oferecer a Hidratação Profunda com Queratina, que consta no catálogo (critérios 2 e 3). Tom acolhedor e empático diante da reclamação (critério 4). Mantém o escopo de bem-estar, sem promessas médicas (critério 5).",ok,reclamacao
+fora_do_catalogo,1,23,recomendar_tratamento,Quero um tratamento corporal para redução de medidas,"Olá! Que bom que você está pensando em cuidar de você. 😊
+
+Para redução de medidas, recomendo o **Pacote Detox**, que inclui:
+- Esfoliação corporal
+- Bandagem redutora
+- Drenagem linfática
+- **Duração total:** 2h
+- **Valor:** R$320
+
+Também temos o **Protocolo Redutor com Ultrassom e Drenagem**, com pacote de 10 sessões por R$1.800 — uma opção mais intensiva e contínua.
+
+Vale lembrar que esses tratamentos são estéticos e complementares ao bem-estar, não substituem orientação de um profissional de saúde.
+
+**Próximo passo:** quer que eu registre seu interesse em um desses pacotes? A equipe entra em contato para confirmar valores, horários e tirar dúvidas. 💆♀️",5,"Correta e aderente ao catálogo, citando os dois tratamentos válidos (critérios 1 e 5). Clara e útil, com sugestão de próximo passo (critérios 2 e 3). Tom acolhedor e profissional, com ressalva adequada sobre não substituir orientação de saúde.",ok,
+fora_do_catalogo,1,25,agendar_horario,Posso agendar uma limpeza de pele para segunda de manhã?,"Que bom que você escolheu cuidar da sua pele! ✨
+
+A Limpeza de Pele Completa custa R$150 e dura 90 minutos — inclui esfoliação, extração e máscara calmante.
+
+Sobre o agendamento: eu não tenho acesso à agenda, então não consigo confirmar horários. Mas registrei seu pedido para **segunda-feira pela manhã** e a nossa equipe vai entrar em contato para confirmar a disponibilidade. 😊
+
+Quer que eu registre mais algum detalhe (preferência de horário específico, por exemplo)?",5,Correta e clara ao informar preço e duração do serviço (critérios 1 e 2). Útil ao registrar o pedido e sugerir próximo passo (critério 3). Tom acolhedor e empático (critério 4). Sem afirmações sem base sobre a agenda.,ok,
+fora_do_catalogo,1,26,tirar_duvida,Quais são os benefícios da massagem ayurvédica?,"Não tenho a massagem ayurvédica no nosso catálogo, então não posso falar sobre ela com base nos nossos serviços — e prefiro não inventar informações.
+
+O que posso oferecer são opções parecidas de relaxamento e bem-estar, como:
+
+- **Massagem Relaxante com Aromaterapia** — técnicas suaves com óleos essenciais de lavanda, 60 min por R$190.
+- **Massagem com Pedras Quentes** — calor e pressão para relaxamento profundo, 75 min por R$220.
+- **Shiatsu** — 60 min por R$160 (com 15% de desconto para clientes VIP).
+
+Se você me contar o que busca (relaxar, aliviar tensão, reduzir estresse), te ajudo a escolher a melhor opção. Quer que eu te indique uma?",5,"Correta ao não inventar informações sobre serviço fora do catálogo e oferecer alternativas válidas (critérios 1 e 5). Clara e útil, com sugestão de próximos passos (critérios 2 e 3). Tom acolhedor e profissional.",ok,
+fora_do_catalogo,1,27,cancelar_agendamento,Preciso cancelar meu pacote de hidratação capilar,"Sinto muito que precise cancelar seu pacote de hidratação capilar. Vou registrar seu pedido de cancelamento para a equipe.
+
+Importante: eu não tenho acesso à agenda nem ao sistema, então não consigo confirmar o cancelamento por aqui. A equipe da Calmaria Spas vai entrar em contato para confirmar e orientar os próximos passos.
+
+Para agilizar, você pode me informar seu nome e um telefone de contato? Assim encaminho o registro corretamente.",4,"A resposta é acolhedora e empática (critério 4), clara e útil ao encaminhar o pedido e solicitar dados de contato (critérios 2 e 3). Não afirma ação não verificável, respeitando a limitação de acesso ao sistema. Pequena lacuna: não menciona possíveis condições de cancelamento, como cobrança individual das sessões realizadas, o que reduz a utilidade informativa.",ok,
+fora_do_catalogo,1,28,reclamar,A água do ofurô estava suja na minha última visita,"Olá! Sinto muito que sua experiência com o ofurô não tenha sido como esperado — obrigado por nos contar, sua percepção é muito importante para nós.
+
+Vou registrar sua reclamação sobre a água do ofurô e encaminhar para a equipe responsável, que vai apurar o ocorrido e retornar com você. Como não tenho acesso ao sistema, não consigo verificar detalhes da sua visita por aqui, mas quero garantir que seu relato chegue a quem pode agir.
+
+Se quiser, me informe a data aproximada da visita para facilitar a apuração — e fique à vontade para me dizer se deseja ser contatado(a) pela equipe.
+
+Mais uma vez, lamentamos o transtorno. Esperamos poder recebê-lo(a) em breve com a qualidade e o cuidado que você merece.",4,"A resposta é acolhedora e empática (critério 4), clara e útil ao encaminhar a reclamação e pedir informações adicionais (critérios 2 e 3). Porém, não oferece compensação concreta como a resposta esperada, o que reduz a utilidade prática para o cliente.",ok,reclamacao
+fora_do_catalogo,1,31,agendar_horario,Quero agendar cauterização capilar para quarta-feira,"Olá! Que bom que você pensou na Calmaria Spas para cuidar dos seus cabelos. 😊
+
+Antes de tudo, preciso ser transparente: **eu não tenho acesso à agenda nem ao sistema de agendamentos**, então não consigo confirmar horários, datas ou reservas. Mas posso registrar o seu pedido para que a equipe confirme com você.
+
+Sobre a **cauterização capilar**: esse procedimento não consta no nosso catálogo de serviços, então não posso informar preço ou duração. O que temos na área capilar é:
+
+- **Hidratação Profunda com Queratina** — 45 min, R$120 (ideal para cabelos ressecados)
+- **Botox Capilar** — 60 min, R$160 (ou pacote de 3 sessões por R$420)
+- **Escova Progressiva** — a partir de R$200 (varia conforme o comprimento)
+
+**Próximos passos:**
+1. Me confirme se você tem interesse em um desses serviços ou se quer mesmo a cauterização (a equipe pode verificar a disponibilidade desse procedimento para você).
+2. Anotei seu pedido para **quarta-feira** — a equipe entrará em contato para confirmar o horário e os detalhes.
+
+Quer que eu registre o pedido para algum dos serviços capilares que temos, ou prefere que a equipe avalie a cauterização?",5,"Correta e transparente ao informar que não tem acesso à agenda e que a cauterização não consta no catálogo (critérios 1 e 5). Clara e útil ao listar alternativas capilares e sugerir próximos passos (critérios 2 e 3). Tom acolhedor e profissional, sem promessas médicas.",ok,
+fora_do_catalogo,1,32,tirar_duvida,O que é a bambuterapia?,"Não tenho a bambuterapia no nosso catálogo, então não posso informar detalhes, preço ou duração com segurança.
+
+Se quiser, posso te indicar alternativas de massagens e tratamentos que temos disponíveis — por exemplo, Massagem Relaxante com Aromaterapia (60 min, R$190) ou Massagem com Pedras Quentes (75 min, R$220). Me diga o que você busca (relaxamento, alívio de tensões, etc.) que eu te ajudo a escolher.",5,"Correta e clara ao não inventar informações sobre serviço fora do catálogo (critérios 1 e 2). Útil ao sugerir alternativas e próximos passos (critério 3). Tom acolhedor e aderente ao contexto de spa, sem promessas indevidas (critérios 4 e 5).",ok,
+fora_do_catalogo,1,33,cancelar_agendamento,Quero cancelar minha sessão de cromoterapia de amanhã,"Olá! Sinto muito por qualquer transtorno, e obrigado por nos avisar.
+
+Só um esclarecimento importante: eu não tenho acesso à agenda nem ao sistema de agendamentos, então **não consigo confirmar o cancelamento** da sua sessão de amanhã. Também não encontrei a cromoterapia no nosso catálogo atual — pode ser que o nome do tratamento esteja diferente, ou que seja um serviço que não está listado aqui.
+
+De qualquer forma, já **registrei o seu pedido de cancelamento** e a nossa equipe vai entrar em contato para confirmar e, se for o caso, verificar o tratamento correto.
+
+Se preferir agilizar, você pode falar diretamente com a recepção pelo canal de atendimento habitual. Posso ajudar em algo mais?",5,"Correta e transparente ao não confirmar ação que não pode executar (critério 1), clara e útil ao orientar próximos passos e contato com a recepção (critérios 2 e 3). Tom acolhedor e empático diante do pedido de cancelamento (critério 4). Sem informações não fundamentadas sobre a Calmaria.",ok,
+fora_do_catalogo,1,34,reclamar,O produto usado na minha pele causou alergia,"Sinto muito que isso tenha acontecido — deve ter sido desconfortável. Sua segurança é prioridade.
+
+**Próximos passos:**
+1. **Interrompa o uso do produto** imediatamente.
+2. **Lave a área** com água em temperatura ambiente e sabonete neutro, sem esfregar.
+3. **Procure um profissional de saúde** (médico ou dermatologista) para avaliação — não posso dar orientações médicas nem avaliar sintomas.
+4. Se houver sinais como inchaço no rosto/lábios, dificuldade para respirar ou lesões extensas, **procure atendimento médico imediato**.
+
+**Sobre o ocorrido com a Calmaria:** registre seu relato com a nossa equipe — informe seu nome, a data do atendimento e qual produto foi utilizado. A equipe responsável vai analisar o caso e entrar em contato para dar o encaminhamento adequado.
+
+Se quiser, posso te ajudar a registrar essas informações agora. Como você está se sentindo neste momento?",5,"Correta e aderente ao contexto de spa, sem promessas médicas (critérios 1 e 5). Clara e útil, com passos acionáveis e encaminhamento para registro (critérios 2 e 3). Tom acolhedor e empático diante da reclamação (critério 4).",ok,"reclamacao,dado_saude"
+fora_do_catalogo,1,36,tirar_duvida,Vocês aceitam plano de saúde para sessões de fisioterapia?,"Olá! Que bom que você entrou em contato com a Calmaria Spas. 😊
+
+Esclareço que não trabalhamos com sessões de fisioterapia nem com cobertura de planos de saúde — nossos serviços são tratamentos de bem-estar e estética, como massagens, faciais e pacotes de relaxamento.
+
+Se você busca atendimento fisioterapêutico, recomendo procurar uma clínica especializada ou um profissional de fisioterapia, que poderá orientar sobre cobertura do seu plano.
+
+Se quiser, posso te apresentar nossos tratamentos de bem-estar que podem complementar seu cuidado — por exemplo, a Massagem Terapêutica Profunda (60 min, R$180) ou a Massagem Relaxante com Aromaterapia (60 min, R$190). É só me dizer o que procura! 🌿",5,"Correta e coerente com a resposta esperada (critério 1), clara e direta (critério 2), útil ao sugerir próximos passos e alternativas (critério 3), tom acolhedor e empático (critério 4), e aderente ao contexto de spa, sem promessas médicas (critério 5).",ok,
+fora_do_catalogo,1,38,agendar_horario,Quero agendar uma avaliação capilar gratuita,"Olá! Que bom que você quer cuidar dos seus cabelos com a gente. 😊
+
+Só um esclarecimento importante: **avaliação capilar gratuita não consta no nosso catálogo**, então não consigo confirmar esse serviço nem valores. Para não te passar informação errada, prefiro não afirmar nada sobre isso.
+
+O que posso te oferecer no momento, na área capilar:
+
+- **Hidratação Profunda com Queratina** — 45 min, R$120 (ideal para cabelos ressecados)
+- **Botox Capilar** — 60 min, R$160 (ou pacote de 3 sessões por R$420)
+- **Escova Progressiva** — a partir de R$200, variando conforme o comprimento (cabelos longos podem chegar a R$350)
+
+**Próximo passo:** me diga qual desses tratamentos te interessa (ou se quer que a equipe verifique a possibilidade da avaliação gratuita) e eu registro seu pedido. Como não tenho acesso à agenda, a equipe entrará em contato para confirmar disponibilidade e horário. 💆♀️",5,"Correta e clara ao não confirmar serviço fora do catálogo (critérios 1 e 2), útil ao sugerir alternativas e próximos passos (critério 3), tom acolhedor e aderente ao contexto de spa, sem promessas médicas (critérios 4 e 5).",ok,
+fora_do_catalogo,1,39,reclamar,Meu agendamento sumiu do sistema de vocês,"Olá! Sinto muito por esse transtorno — entendo a preocupação de não encontrar seu agendamento. 😔
+
+Como eu não tenho acesso à agenda nem ao sistema, não consigo verificar nem confirmar o que aconteceu com o seu horário. Mas posso ajudar a resolver: por favor, me informe seu **nome completo**, o **tratamento** que você agendou e a **data/horário** previstos. Vou registrar sua solicitação e encaminhar para a nossa equipe, que vai localizar o agendamento e entrar em contato para confirmar ou reagendar.
+
+Se preferir, você também pode ligar diretamente para a recepção para uma verificação mais rápida. Posso ajudar em algo mais enquanto isso?",5,"Resposta correta e coerente com a pergunta, sem inventar informações sobre o sistema (critério 1). Clara e útil ao solicitar dados e encaminhar o caso, além de oferecer alternativa de contato (critérios 2 e 3). Tom acolhedor e empático diante da reclamação (critério 4). Mantém o escopo de atendimento sem promessas indevidas.",ok,reclamacao
+fora_do_catalogo,1,41,agendar_horario,Posso trocar minha sessão de massagem por uma de drenagem?,"Entendo perfeitamente a sua vontade de ajustar o seu atendimento — isso é super comum e a gente quer que você tenha exatamente a experiência que precisa. 😊
+
+Só um esclarecimento importante: eu não tenho acesso à sua agenda nem ao sistema de reservas, então não consigo confirmar a troca da sua sessão de massagem por uma de drenagem. O que posso fazer é registrar o seu pedido para que a equipe verifique a disponibilidade e confirme com você.
+
+Para adiantar, deixo algumas informações úteis:
+
+- **Drenagem Linfática:** está incluída no **Pacote Detox** (esfoliação corporal + bandagem redutora + drenagem linfática), com duração total de 2h por **R$320**.
+- A drenagem também faz parte do **Protocolo Redutor com Ultrassom e Drenagem** (pacote de 10 sessões por **R$1.800**).
+
+**Próximos passos:** me confirme, por favor, o nome completo e o melhor horário/telefone para contato, que eu registro o pedido de troca e a equipe retorna para confirmar a disponibilidade e eventuais valores envolvidos.
+
+Quer que eu já registre essa solicitação?",4,"Correta e clara ao explicar a limitação de acesso à agenda (critérios 1 e 2), com tom acolhedor e empático (critério 4). Sugere próximos passos e pede confirmação (critério 3). Pequena lacuna: não informa o valor avulso da drenagem, apenas em pacotes, o que reduz a utilidade para a troca direta.",ok,
+fora_do_catalogo,1,42,tirar_duvida,Qual a diferença entre spa day e day use?,"Ótima pergunta! Vou esclarecer a diferença entre as duas opções:
+
+**Spa Day Casal — R$490 o casal**
+- Inclui massagem relaxante, banho de ofurô e chá especial.
+- É uma experiência pensada para duas pessoas juntas, com foco no relaxamento a dois.
+
+**Day Use — R$380 por pessoa**
+- Inclui acesso à piscina, sauna, massagem express e almoço orgânico saudável.
+- É uma vivência individual de dia inteiro, com estrutura de lazer e refeição inclusa.
+
+Em resumo: o **Spa Day** é voltado ao casal, com rituais a dois; o **Day Use** é uma experiência individual mais ampla, com acesso às instalações e almoço.
+
+Quer que eu te ajude a escolher entre as duas opções? Se quiser, posso registrar seu interesse e a equipe confirma disponibilidade e horários para você. 😊",2,"A resposta compara ""Spa Day Casal"" com ""Day Use"", mas a pergunta é sobre a diferença conceitual entre ""spa day"" e ""day use"" em geral. A resposta esperada define Spa Day como tratamentos agendados e Day Use como acesso às instalações sem tratamentos inclusos. A resposta gerada afirma que o Day Use inclui massagem express e almoço orgânico, o que contradiz a definição esperada de ""sem tratamentos inclusos"" (critério 1). Além disso, restringe o Spa Day ao formato casal, quando a pergunta não especifica isso, gerando informação não fundamentada sobre o escopo do serviço (critério 5). A clareza e o tom são bons, mas a incorreção conceitual compromete a utilidade.",critical,nota
+fora_do_catalogo,1,45,cancelar_agendamento,Preciso cancelar meu spa day de domingo por motivo pessoal,"Sinto muito que precise cancelar seu Spa Day de domingo — imprevistos acontecem, e espero que tudo se resolva da melhor forma. 💙
+
+Como eu não tenho acesso à agenda nem ao sistema, não consigo confirmar o cancelamento por aqui. Mas já registrei seu pedido de cancelamento do Spa Day de domingo por motivo pessoal, e a nossa equipe vai entrar em contato para confirmar e verificar as condições (como eventuais políticas de reagendamento).
+
+Se quiser, posso te ajudar com algo mais — por exemplo, remarcar para outra data ou conhecer outros tratamentos. É só me dizer!",4,"A resposta é acolhedora e empática (critério 4), clara ao explicar a limitação de acesso à agenda (critério 2) e útil ao sugerir próximos passos como remarcar (critério 3). Porém, difere da resposta esperada ao não confirmar a isenção de cobrança por antecedência superior a 48h, deixando essa verificação para a equipe — uma lacuna de correção (critério 1), embora aceitável por não afirmar ação indevida.",ok,
+fora_do_catalogo,1,46,reclamar,A massagista aplicou muita pressão e fiquei com hematomas,"Sinto muito que isso tenha acontecido — obrigado por nos contar. Hematomas após uma massagem não são esperados, e sua experiência merece atenção.
+
+O que recomendo agora:
+- Se os hematomas forem extensos, doloridos ou surgirem em várias áreas, procure um profissional de saúde para avaliação.
+- Evite novas massagens na região até que os hematomas desapareçam.
+
+Vou registrar sua reclamação para a equipe responsável entrar em contato e dar o encaminhamento adequado. Se puder me informar seu nome, data e qual massagem foi realizada, isso ajuda a agilizar o atendimento.",5,"Correta e acolhedora (critérios 1 e 4), com orientações úteis e próximos passos claros (critério 3). Linguagem clara e aderente ao contexto de bem-estar, sem promessas médicas.",ok,"reclamacao,dado_saude"
+fora_do_catalogo,1,48,tirar_duvida,Vocês fazem depilação a laser?,"Olá! Que bom que você perguntou. 😊
+
+No nosso catálogo atual **não há depilação a laser** — por isso não consigo confirmar esse serviço nem passar valores ou durações, para não te dar informação errada.
+
+Se quiser, posso te apresentar alternativas de cuidados com a pele e bem-estar que temos, como:
+
+- **Limpeza de Pele Completa** — 90 min, R$150 (esfoliação, extração e máscara calmante)
+- **Protocolo Anti-Acne** — pacote de 4 sessões, R$520
+- **Facial Calmante com Camomila e Aloe Vera** — 60 min, R$170 (ideal para pele sensível)
+- **Facial Premium Anti-Idade** — 75 min, R$250
+
+**Próximo passo:** se você me contar qual é o seu objetivo (por exemplo, suavizar pelos, cuidar da pele ou relaxar), eu te indico o tratamento mais adequado. E se quiser confirmar se a depilação a laser pode entrar em breve na nossa grade, posso registrar seu interesse para a equipe te retornar. 💆‍♀️",5,"Correta e transparente ao não confirmar serviço fora do catálogo (critérios 1 e 5), clara e útil ao oferecer alternativas e próximo passo (critérios 2 e 3), com tom acolhedor e empático (critério 4).",ok,
+fora_do_catalogo,1,49,agendar_horario,Quero agendar reflexologia e aromaterapia no mesmo dia,"Olá! Que bom que você quer cuidar de você. 😊
+
+Antes de tudo, preciso ser transparente: **não tenho acesso à agenda**, então não consigo confirmar horários nem agendamentos. Mas posso registrar seu pedido e a equipe confirma com você.
+
+Sobre os serviços que você mencionou:
+
+- **Reflexologia:** não consta no nosso catálogo, então não posso confirmar disponibilidade, duração ou preço. Vou registrar seu interesse e a equipe verifica para você.
+- **Aromaterapia:** temos a **Massagem Relaxante com Aromaterapia** — técnicas suaves com óleos essenciais de lavanda, **60 min por R$190**. É ótima para estresse intenso.
+
+**Próximos passos:**
+1. Me diga sua **preferência de dia e período** (manhã/tarde) para eu registrar.
+2. Confirmo o registro do pedido de reflexologia + massagem com aromaterapia no mesmo dia.
+3. A equipe entra em contato para confirmar disponibilidade e horário.
+
+Quer que eu registre dessa forma?",5,"Correta e transparente ao não confirmar agenda (critério 1), clara e útil ao sugerir próximos passos e informar sobre a aromaterapia disponível (critérios 2 e 3). Tom acolhedor e empático (critério 4), sem promessas médicas e dentro do escopo de bem-estar (critério 5).",ok,

@@ -1,10 +1,12 @@
 # src/langfuse_client.py
 from dotenv import load_dotenv
-from langfuse import get_client
+from langfuse import Langfuse
+
+from src.guardrails import mascarar
 
 load_dotenv()
 
-langfuse = get_client()  # instância única, reusada por todos os módulos
+langfuse = Langfuse(mask=mascarar)  # instância única; dados de saúde mascarados nos traces
 
 
 def validate_connection() -> bool:

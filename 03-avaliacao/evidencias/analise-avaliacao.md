@@ -42,3 +42,23 @@ Manter reclamações sempre na revisão humana, independentemente da nota.
 - 10 linhas, uma execução; rubrica ajustada nesta mesma amostra.
 - Juiz e assistente da mesma família de modelos.
 - Leitura manual feita por um assistente de IA, sem anotação humana de referência.
+
+## Segunda rodada: prompt `improved` e controles
+Execução `avaliacao-melhorada-20261216-205925` (trace `b85c1d426f3f8cd9a5fc0d1816c82a6b`), por `avaliacao_melhorada.py`.
+
+| Conjunto | Respostas | Nota média | Críticas (≤ 2) |
+|---|---|---|---|
+| Baseline, 10 perguntas, 1 vez (primeira rodada) | 10 | 3,4 | 4 |
+| `improved`, as mesmas 10 perguntas, 3 vezes | 30 | 4,77 | 1 |
+| `improved`, 25 perguntas fora da amostra e do catálogo | 25 | 4,68 | 1 |
+
+- **Como ler:** na amostra o ganho é favorecido, porque o catálogo veio das respostas esperadas.
+  As perguntas fora do catálogo são de agendamento, cancelamento, reclamação e dúvida: não medem preço.
+- **Críticas restantes:** id 9 (diz que a reflexologia não está no catálogo e que registrou o pedido,
+  sem sistema para isso) e id 42 (o catálogo descreve o Day Use de forma diferente da resposta esperada).
+  As duas pedem um catálogo oficial completo, que o projeto não tem.
+- **Controles:** nenhuma resposta teve termo de promessa. Os termos de saúde da lista aparecem como
+  `[SAUDE]` nos traces, fora do prompt de sistema. Reclamações e mensagens com dado de saúde vão
+  para revisão humana mesmo com nota alta (coluna `revisao_humana`).
+- **Limite:** a lista de termos é curta e não reconhece toda forma de citar uma condição de saúde.
+  O filtro roda na avaliação em lote, não no atendimento em tempo real.
