@@ -5,7 +5,7 @@
 python3 -m venv venv && source venv/bin/activate
 python -m pip install -r requirements.txt
 cp .env.example .env    # ou manter o .env na pasta acima
-python -m unittest tests.test_simple_score tests.test_judge_parser tests.test_thresholds
+python -m unittest discover -s tests
 python avaliacao.py     # cerca de 38 chamadas ao modelo
 python avaliacao_melhorada.py  # segunda rodada, cerca de 165 chamadas
 ```
