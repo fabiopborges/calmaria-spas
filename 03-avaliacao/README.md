@@ -40,6 +40,11 @@ termos de saúde nos traces (o modelo recebe o texto normalmente).
 
 A frase "com resultados visíveis" foi retirada do catálogo depois da primeira rodada.
 
+## Chat local (demonstração)
+`python chat.py` abre uma tela em http://127.0.0.1:8765 com o prompt `improved`, os alertas de
+revisão humana e o link do trace. Só responde neste computador; use dados fictícios.
+O assistente não acessa agenda nem registra pedidos, mesmo que a resposta sugira isso.
+
 ## Modelos
 `deepseek-flash` (assistente e classificador) e `deepseek-v4-pro` (juiz), pela API compatível com
 o SDK `openai`, no lugar dos modelos OpenAI citados no enunciado.
